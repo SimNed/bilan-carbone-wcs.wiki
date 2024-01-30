@@ -1,2 +1,1 @@
-
-![Diagram 2024-01-29 17-22-22](https://github.com/SimNed/bilan-carbone-wcs/assets/87968524/0aae2ea4-b580-4eb5-8a5c-ff7e28b0e0c6)
+Maquette Figma : https://www.figma.com/file/RByLD16WJIXk4Bt4pnwqOx/Wild-Carbon?type=design&node-id=0-1&mode=design
