@@ -1,3 +1,5 @@
+[lien vers la maquette Figma](Maquette Figma : https://www.figma.com/file/RByLD16WJIXk4Bt4pnwqOx/Wild-Carbon?type=design&node-id=0-1&mode=design)
+
 ## Accueil (utilisateur connecté)
 ![accueil](https://github.com/SimNed/bilan-carbone-wcs/assets/87968524/a70c4573-2c35-4801-932a-5bf654ec117f)
 
