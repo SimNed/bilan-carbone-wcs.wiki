@@ -1,9 +1,6 @@
 # Wild-carbon
 
-## Nous souhaitons développer une plateforme permettant de suivre facilement son empreinte
-## carbone.
-
-### MVP
+## Nous souhaitons développer une plateforme permettant de suivre facilement son empreinte carbone.
 
 En arrivant sur l’app, l’utilisateur peut facilement s’enregistrer puis se connecter. Une fois
 connecté, l’utilisateur peut en quelques clics seulement entrer une nouvelle “dépense carbone”.
