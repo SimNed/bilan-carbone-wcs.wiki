@@ -1,5 +1,3 @@
-# Diagrammes de cas d'utilisation
-
 ## Accueil
 ![page_accueil](https://github.com/SimNed/bilan-carbone-wcs/assets/87968524/10afce4b-3d6d-4133-b98e-623a32402898)
 
