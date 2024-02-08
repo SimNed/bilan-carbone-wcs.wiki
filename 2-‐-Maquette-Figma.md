@@ -1,5 +1,5 @@
 ## Accueil (utilisateur connecté)
-![Accueil](https://github.com/SimNed/bilan-carbone-wcs/assets/87968524/e46749c3-00d2-45a8-bdc1-a01f3dac44f2)
+![Group 1](https://github.com/SimNed/bilan-carbone-wcs/assets/87968524/b9b0c701-7271-40b6-9a9f-e2c06c2b102c)
 
 ## Header
 ![Header](https://github.com/SimNed/bilan-carbone-wcs/assets/87968524/eda2d86b-d605-4981-a5aa-965ac52d1674)
@@ -11,3 +11,6 @@
 
 ## Inscription
 ![SignUp](https://github.com/SimNed/bilan-carbone-wcs/assets/87968524/4feca46c-3c20-41d1-bbc4-b555ff289d88)
+
+## Profil
+![Profil](https://github.com/SimNed/bilan-carbone-wcs/assets/87968524/6d057325-a895-4fa0-b314-167c05796fa2)
