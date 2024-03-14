@@ -1,1 +1,1 @@
-librairie de toast **notistack** : https://notistack.com/
+**Notistack**, librairie de toasts: https://notistack.com/
